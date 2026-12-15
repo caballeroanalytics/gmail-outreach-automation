@@ -38,7 +38,6 @@ A Python agent that runs against a Gmail inbox and keeps the employer outreach t
 | Gmail API (Google Cloud) | Inbox access, thread reading, draft creation |
 | Google Sheets API | Automated logging and status updates |
 | `google-auth` / `google-api-python-client` | OAuth 2.0 authentication |
-| `pandas` | Data structuring and status logic |
 
 ---
 
@@ -71,6 +70,43 @@ Follow-Up Flagging
 Draft Generator
 (follow-up drafts in Gmail for flagged contacts)
 ```
+
+---
+
+## Run It
+
+```
+pip install -r requirements.txt
+python main.py --demo
+```
+
+Demo mode runs the full pipeline on `sample_data/sample_threads.json` and writes `output/tracker_demo.csv`. It needs no Google account.
+
+For a live inbox, follow `auth/credentials_setup.md`, set your address, employer domains and Sheet ID in `config.py`, then run `python main.py`. The agent saves drafts only. It never sends email.
+
+---
+
+## Files
+
+```
+gmail-outreach-automation/
+├── main.py                   # runs the pipeline (--demo, --no-drafts, --as-of)
+├── config.py                 # search query, employer domains, thresholds, Sheet ID
+├── agent/
+│   ├── gmail_reader.py       # OAuth sign-in, thread fetch, message parsing
+│   ├── thread_classifier.py  # status per thread, rolled up to one row per employer
+│   ├── followup_flagging.py  # Overdue and Not Started flags
+│   ├── sheets_logger.py      # updates existing rows or appends new ones in Google Sheets
+│   └── draft_generator.py    # follow-up drafts saved to Gmail
+├── auth/credentials_setup.md # Google Cloud OAuth setup
+└── sample_data/sample_threads.json
+```
+
+---
+
+## About This Code
+
+The original agent ran against a work inbox, and that code is no longer available. This repo is a rebuild of the same workflow, with sample data in place of real employer contacts. The results below come from the original workflow.
 
 ---
 
