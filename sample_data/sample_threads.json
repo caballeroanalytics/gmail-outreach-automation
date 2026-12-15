@@ -1,0 +1,41 @@
+{
+  "my_email": "outreach@college.example.edu",
+  "as_of": "2025-04-10T12:00:00+00:00",
+  "employer_names": {
+    "regionalenergy.example.com": "Regional Energy Co.",
+    "contractora.example.com": "General Contractor A",
+    "electricalb.example.com": "Electrical Contractor B",
+    "renewableenergy.example.com": "Renewable Energy Co."
+  },
+  "prospects": [
+    {"employer": "Local Contractor C", "email": "info@localcontractorc.example.com"}
+  ],
+  "threads": [
+    {
+      "thread_id": "t001",
+      "messages": [
+        {"from": "outreach@college.example.edu", "to": "hr@regionalenergy.example.com", "date": "2025-04-02T15:10:00+00:00", "subject": "Spring job fair invitation", "body": "Hello, we'd like to invite your team to our spring job fair."},
+        {"from": "hr@regionalenergy.example.com", "to": "outreach@college.example.edu", "date": "2025-04-08T14:22:00+00:00", "subject": "Re: Spring job fair invitation", "body": "Thanks for reaching out. Can you send the date and table details?"}
+      ]
+    },
+    {
+      "thread_id": "t002",
+      "messages": [
+        {"from": "outreach@college.example.edu", "to": "jobs@contractora.example.com", "date": "2025-03-25T16:00:00+00:00", "subject": "Advisory board seat", "body": "Would you consider joining our construction program advisory board?"},
+        {"from": "jobs@contractora.example.com", "to": "outreach@college.example.edu", "date": "2025-04-01T13:45:00+00:00", "subject": "Re: Advisory board seat", "body": "Count us in. Please send the meeting schedule."}
+      ]
+    },
+    {
+      "thread_id": "t003",
+      "messages": [
+        {"from": "outreach@college.example.edu", "to": "careers@electricalb.example.com", "date": "2025-03-20T17:30:00+00:00", "subject": "Hiring partnership for electrical graduates", "body": "Our electrical program graduates in May. Are you hiring entry-level technicians?"}
+      ]
+    },
+    {
+      "thread_id": "t004",
+      "messages": [
+        {"from": "outreach@college.example.edu", "to": "talent@renewableenergy.example.com", "date": "2025-04-05T18:05:00+00:00", "subject": "Internship partnership", "body": "We'd like to talk about summer internships for our energy technology students."}
+      ]
+    }
+  ]
+}
