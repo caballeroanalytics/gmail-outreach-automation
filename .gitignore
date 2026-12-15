@@ -1,0 +1,6 @@
+auth/credentials.json
+auth/token.json
+output/
+__pycache__/
+*.pyc
+.env
